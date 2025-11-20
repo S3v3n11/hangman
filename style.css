@@ -1,0 +1,79 @@
+.Title {
+  text-align: center;
+  text-decoration: underline;
+  font-family: "Arial", sans-serif;
+  font-size: 36px;
+}
+
+body {
+  text-align: center;
+  font-family: "Arial", sans-serif;
+  background-color: #b69191;
+  margin: 0;
+  padding: 20px;
+}
+
+input {
+  background: lightyellow;
+  color: #000000;
+  border-radius: 5px;
+  border: 2px solid #c54242;
+}
+
+label {
+  font-size: 18px;
+  margin-right: 10px;
+  color: white;
+}
+
+button {
+  background-color: #c54242;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  text-shadow: 1px 1px 10px black;
+}
+
+#messageDisplay {
+  margin-top: 20px;
+  font-size: 18px;
+  color: white;
+  text-decoration: underline;
+}
+
+.div {
+  margin-top: 20px;
+  font-size: 18px;
+  color: white;
+  text-decoration: underline;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  margin-top: 20px;
+}
+
+#incorrectGuessesDisplay {
+  font-size: 18px;
+  color: white;
+  text-decoration: underline;
+  text-align: left;
+  position: static;
+}
+
+#correctGuessesDisplay {
+  font-size: 18px;
+  color: white;
+  text-decoration: underline;
+  text-align: right;
+  position: static;
+}

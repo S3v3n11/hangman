@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Letter Guessing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 class="Title">Hangman</h1>
+    <h1 id="guessedLettersDisplay">_ _ _ _ _</h1>
+    <label for="letterInput">Enter your guess:</label>
+    <input type="text" id="letterInput" maxlength="1" />
+    <button id="guessButton" onclick="guessLetter(document.getElementById('letterInput').value)">Submit Guess</button>
+  <div class="flex-container">
+  <div id="incorrectGuessesDisplay" class="div">Incorrect Guesses: </div>
+  <div id="correctGuessesDisplay" class="div">Correct Guesses</div>
+</div>
+    <script src="script.js"></script>
+  </body>
+</html>
